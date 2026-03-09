@@ -1,6 +1,6 @@
-function multiplicar(a, b) {
-  return a * b;
+function media(a, b) {
+  return (a + b) / 2;
 }
 
-let resultado = multiplicar(4, 5);
+let resultado = media(8, 6);
 console.log(resultado);
